@@ -1,0 +1,31 @@
+# Environment variables
+.env
+
+# Dataset
+data/raw/
+data/vibe_dataset/
+
+# Virtual environments
+venv/
+.venv/
+
+# Trained models
+models/*.pkl
+
+# Generated results
+results/*.png
+results/metrics.txt
+
+# Temporary files
+temp_upload.jpg
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
